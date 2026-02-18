@@ -1,0 +1,42 @@
+1,Final equity:   $1,866,427.23
+1,Total return:   -6.68%
+1,Max drawdown:   9.05%
+1,Sharpe-like:    -0.52
+1,Trades:         32
+1,- Sharpe-like -0.52：单位波动获得的收益，越高通常越好。
+2,Final equity:   $1,866,427.23
+2,Total return:   -6.68%
+2,Max drawdown:   9.05%
+2,Sharpe-like:    -0.52
+2,Trades:         32
+2,- Sharpe-like -0.52：单位波动获得的收益，越高通常越好。
+3,Final equity:   $1,866,427.23
+3,Total return:   -6.68%
+3,Max drawdown:   9.05%
+3,Sharpe-like:    -0.52
+3,Trades:         32
+3,- Sharpe-like -0.52：单位波动获得的收益，越高通常越好。
+4,Final equity:   $1,866,427.23
+4,Total return:   -6.68%
+4,Max drawdown:   9.05%
+4,Sharpe-like:    -0.52
+4,Trades:         32
+4,- Sharpe-like -0.52：单位波动获得的收益，越高通常越好。
+5,Final equity:   $1,866,427.23
+5,Total return:   -6.68%
+5,Max drawdown:   9.05%
+5,Sharpe-like:    -0.52
+5,Trades:         32
+5,- Sharpe-like -0.52：单位波动获得的收益，越高通常越好。
+42,Final equity:   $1,866,427.23
+42,Total return:   -6.68%
+42,Max drawdown:   9.05%
+42,Sharpe-like:    -0.52
+42,Trades:         32
+42,- Sharpe-like -0.52：单位波动获得的收益，越高通常越好。
+99,Final equity:   $1,866,427.23
+99,Total return:   -6.68%
+99,Max drawdown:   9.05%
+99,Sharpe-like:    -0.52
+99,Trades:         32
+99,- Sharpe-like -0.52：单位波动获得的收益，越高通常越好。

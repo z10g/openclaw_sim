@@ -1,0 +1,16 @@
+=== OpenClaw Simulation Report ===
+Data source:   csv
+Days: 7
+Seed: 42
+Initial equity: $2,000,000.00
+Final equity:   $2,630,524.07
+Total return:   31.53%
+Max drawdown:   12.16%
+Sharpe-like:    0.81
+Trades:         192
+
+=== 小白解读 ===
+- 总收益率 31.53%：从初始资金到结束资金的增长比例。
+- 最大回撤 12.16%：中途从高点回落的最坏幅度，越低越稳。
+- 交易笔数 192：策略交易活跃度，高频策略通常更高。
+- Sharpe-like 0.81：单位波动获得的收益，越高通常越好。

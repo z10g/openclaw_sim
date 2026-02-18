@@ -1,0 +1,67 @@
+rank,market_a,market_b,points,total_return_pct,max_drawdown_pct,sharpe_like,trades
+1,Will the U.S. collect between $100b and $200b in revenue in 2025?,"Will Trump deport 750,000 or more people in 2025?",720,20.68328612166054,9.373751664601942,0.646056773918915,127
+2,"Will Trump deport 1,000,000-1,250,000 people?","Will Trump deport 750,000 or more people in 2025?",720,15.84529341494732,8.42402366025063,0.7136013144362887,170
+3,"Will Trump deport less than 250,000?","Will Trump deport 1,000,000-1,250,000 people?",720,15.650783923840638,8.209992845773158,0.5987663506535252,199
+4,Will the U.S. collect less than $100b in revenue in 2025?,"Will Trump deport 750,000 or more people in 2025?",720,15.577798646047572,4.017815044944504,1.0466955713232,127
+5,Will the U.S. collect between $100b and $200b in revenue in 2025?,Will the U.S. collect between $1t and $2t in revenue in 2025?,720,15.25040544293076,7.5602035419890985,0.8567932202453147,281
+6,"Will Trump deport less than 250,000?",Will the U.S. collect between $100b and $200b in revenue in 2025?,720,14.750064092081622,6.525582173171103,0.6880121084281949,130
+7,Will the U.S. collect between $100b and $200b in revenue in 2025?,"Will Trump deport 500,000-750,000- people?",720,14.018627829387015,5.502996534123498,0.7247213297497815,136
+8,"Will Trump deport 750,000 or more people in 2025?","Will Trump deport 1,500,000-1,750,000 people?",720,13.615365168761674,7.085504694341613,0.6577630980813345,181
+9,Will the U.S. collect between $100b and $200b in revenue in 2025?,"Will Trump deport 1,500,000-1,750,000 people?",720,13.438746307329088,4.896521049972037,0.7900081738583605,210
+10,Will the U.S. collect between $100b and $200b in revenue in 2025?,"Will Trump deport 1,000,000-1,250,000 people?",720,13.051034872458084,6.6215721996727135,0.795142513049129,309
+11,"Will Trump deport less than 250,000?","Will Trump deport 500,000-750,000- people?",720,12.75776380659209,16.684419812803664,0.3793339114481498,124
+12,"Will Trump deport less than 250,000?",Will the U.S. collect between $500b and $1t in revenue in 2025?,720,12.475372637142986,12.00721647166896,0.49647191905973276,262
+13,"Will Trump deport less than 250,000?","Will Trump deport 1,500,000-1,750,000 people?",720,11.726512682563136,11.585003651264538,0.45297042768658646,221
+14,Will GTA 6 cost $100+?,Will the U.S. collect between $100b and $200b in revenue in 2025?,720,10.068387166130659,5.029292679601741,0.5672521545110766,175
+15,Will the U.S. collect between $1t and $2t in revenue in 2025?,"Will Trump deport 750,000 or more people in 2025?",720,9.830399793493095,9.838850885900316,0.47846548237867154,285
+16,Will the U.S. collect between $500b and $1t in revenue in 2025?,"Will Trump deport 500,000-750,000- people?",720,9.066041939343558,26.51119228348151,0.30039378125008287,264
+17,"Will Trump deport 250,000-500,000 people?","Will Trump deport 750,000 or more people in 2025?",720,8.73388496814915,5.076912924264138,0.5081454284365535,108
+18,Will the U.S. collect between $500b and $1t in revenue in 2025?,"Will Trump deport 750,000 or more people in 2025?",720,8.06330991002177,11.541961390375615,0.37569812827707955,227
+19,Will the U.S. collect between $100b and $200b in revenue in 2025?,Will the U.S. collect between $500b and $1t in revenue in 2025?,720,7.87997271154453,4.495123938752836,0.5994630999161733,236
+20,"Will Trump deport 250,000-500,000 people?","Will Trump deport 500,000-750,000- people?",720,7.362016859493357,13.825735358256964,0.27965007257866853,136
+21,"Will Trump deport 500,000-750,000- people?","Will Trump deport 750,000 or more people in 2025?",720,6.170517357054353,19.594013653582063,0.2490745426139658,121
+22,Will GTA 6 cost $100+?,"Will Trump deport 750,000 or more people in 2025?",720,3.2562509376450324,6.7173319419643,0.24947311711444897,156
+23,"Will Trump deport less than 250,000?",Will the U.S. collect between $1t and $2t in revenue in 2025?,720,2.5810035238391373,12.673917789487096,0.1684723320400939,316
+24,Will the U.S. collect less than $100b in revenue in 2025?,"Will Trump deport less than 250,000?",720,2.3686191378638033,9.855591611866487,0.15435459383551892,133
+25,Will the U.S. collect less than $100b in revenue in 2025?,"Will Trump deport 250,000-500,000 people?",720,1.901102309749834,0.7595025374104265,0.7972182626938741,123
+26,Will the U.S. collect between $1t and $2t in revenue in 2025?,"Will Trump deport 500,000-750,000- people?",720,1.7913848997816562,13.813001817571779,0.1341376397365238,342
+27,Will the U.S. collect between $500b and $1t in revenue in 2025?,"Will Trump deport 1,000,000-1,250,000 people?",720,1.4260409544545691,7.861470295627232,0.12133889650784456,270
+28,"Will Trump deport 250,000-500,000 people?","Will Trump deport 1,000,000-1,250,000 people?",720,0.4190882517562131,7.573823955883584,0.06771579176187842,240
+29,"Will Trump deport less than 250,000?","Will Trump deport 750,000 or more people in 2025?",720,0.2913064154736232,13.161617417906724,0.08594289312207967,95
+30,"Will Trump deport less than 250,000?",Will the U.S. collect between $200b and $500b in revenue in 2025?,720,0.04000458215953549,10.639059273783765,0.05778326403635003,129
+31,Will the U.S. collect between $1t and $2t in revenue in 2025?,"Will Trump deport 1,500,000-1,750,000 people?",720,-0.07815066973986104,10.50256236157336,0.05171901473123465,528
+32,Will the U.S. collect less than $100b in revenue in 2025?,Will the U.S. collect between $100b and $200b in revenue in 2025?,720,-0.09489932184242643,5.588370371250499,0.03404712119010411,119
+33,"Will Trump deport 1,000,000-1,250,000 people?","Will Trump deport 500,000-750,000- people?",720,-0.1493115833650576,10.222192948458156,0.05979713819860275,201
+34,Will the U.S. collect between $1t and $2t in revenue in 2025?,Will the U.S. collect between $500b and $1t in revenue in 2025?,720,-0.22974284648239846,7.19380599974976,0.03202490368121282,423
+35,"Will Trump deport 250,000-500,000 people?","Will Trump deport 1,500,000-1,750,000 people?",720,-0.38680754764234876,7.414749805671443,0.030579539352737366,309
+36,Will the U.S. collect less than $100b in revenue in 2025?,Will the U.S. collect between $500b and $1t in revenue in 2025?,720,-0.5857960517628351,14.341663654389,0.018989329125867364,266
+37,Will the U.S. collect between $200b and $500b in revenue in 2025?,"Will Trump deport 500,000-750,000- people?",720,-0.6059145824632142,18.066045206657456,0.1139128035282952,145
+38,"Will Trump deport 500,000-750,000- people?","Will Trump deport 1,500,000-1,750,000 people?",720,-0.6292009303343832,13.189221086805858,0.040175425706079515,320
+39,Will the U.S. collect less than $100b in revenue in 2025?,"Will Trump deport 1,500,000-1,750,000 people?",720,-0.7634923815060873,10.951107547180444,0.010716246911933998,269
+40,Will the U.S. collect between $1t and $2t in revenue in 2025?,"Will Trump deport 1,000,000-1,250,000 people?",720,-0.878025123938953,10.320321820976828,0.029122930765670067,428
+41,"Will Trump deport 1,000,000-1,250,000 people?","Will Trump deport 1,500,000-1,750,000 people?",720,-1.036186530542944,8.593955755455058,0.02575306300441328,360
+42,Will the U.S. collect less than $100b in revenue in 2025?,Will the U.S. collect between $1t and $2t in revenue in 2025?,720,-1.0621081477619825,11.70545592117084,-0.008243243022884424,453
+43,Will the U.S. collect between $200b and $500b in revenue in 2025?,Will the U.S. collect between $100b and $200b in revenue in 2025?,720,-1.1947092480191728,9.280808365245486,-0.05756502058120377,106
+44,"Will Trump deport 250,000-500,000 people?",Will the U.S. collect between $500b and $1t in revenue in 2025?,720,-1.2839790073732031,5.581071746549652,-0.04850811208789168,240
+45,Will the U.S. collect between $500b and $1t in revenue in 2025?,"Will Trump deport 1,500,000-1,750,000 people?",720,-1.464218068770354,8.126201074665788,-0.043140394099947285,419
+46,Will GTA 6 cost $100+?,Will the U.S. collect between $1t and $2t in revenue in 2025?,720,-1.585692428744398,9.631896838943124,-0.07233717195643319,204
+47,"Will Trump deport 250,000-500,000 people?","Will Trump deport less than 250,000?",720,-1.730714856615255,7.469207922860403,-0.042445838887925295,125
+48,Will the U.S. collect less than $100b in revenue in 2025?,"Will Trump deport 1,000,000-1,250,000 people?",720,-2.209826320046524,6.903966832160507,-0.13212148111029626,258
+49,Will the U.S. collect between $200b and $500b in revenue in 2025?,"Will Trump deport 1,500,000-1,750,000 people?",720,-2.2482800208488944,4.804195639258964,-0.14437965910072031,218
+50,Will GTA 6 cost $100+?,"Will Trump deport 1,000,000-1,250,000 people?",720,-2.41809184579117,5.906888947389839,-0.13907921345489807,196
+51,"Will Trump deport 250,000-500,000 people?",Will the U.S. collect between $100b and $200b in revenue in 2025?,720,-2.514012414655462,9.370973031341222,-0.16722515180807987,134
+52,Will the U.S. collect less than $100b in revenue in 2025?,"Will Trump deport 500,000-750,000- people?",720,-2.8067421439116123,15.798081999388339,-0.022451767117491944,125
+53,"Will Trump deport 250,000-500,000 people?",Will GTA 6 cost $100+?,720,-3.083246174318751,5.0258598121680205,-0.3892741032073207,162
+54,Will the U.S. collect between $200b and $500b in revenue in 2025?,Will the U.S. collect between $1t and $2t in revenue in 2025?,720,-3.1273735448316553,11.056369295546165,-0.15765112341133955,282
+55,Will the U.S. collect less than $100b in revenue in 2025?,Will the U.S. collect between $200b and $500b in revenue in 2025?,720,-3.3384121252470997,5.258413450427792,-0.38141470919614934,148
+56,"Will Trump deport 250,000-500,000 people?",Will the U.S. collect between $1t and $2t in revenue in 2025?,720,-3.497168737988151,8.686519035290289,-0.16487044844396367,274
+57,Will GTA 6 cost $100+?,Will the U.S. collect between $500b and $1t in revenue in 2025?,720,-4.056466998197301,9.803976109226396,-0.2449805911119135,285
+58,Will GTA 6 cost $100+?,"Will Trump deport 1,500,000-1,750,000 people?",720,-4.215767596221238,8.861307422580818,-0.22744192686521397,293
+59,Will the U.S. collect less than $100b in revenue in 2025?,Will GTA 6 cost $100+?,720,-5.369059178463393,11.3493899912954,-0.26471238477176573,142
+60,Will GTA 6 cost $100+?,"Will Trump deport 500,000-750,000- people?",720,-5.702293628633441,10.098049835295308,-0.21619983319813119,156
+61,Will the U.S. collect between $200b and $500b in revenue in 2025?,"Will Trump deport 1,000,000-1,250,000 people?",720,-5.890447094140621,13.499399577997032,-0.2861235182657915,169
+62,Will the U.S. collect between $200b and $500b in revenue in 2025?,Will the U.S. collect between $500b and $1t in revenue in 2025?,720,-5.9075451706518765,8.622782351506398,-0.31766589702583126,245
+63,"Will Trump deport 250,000-500,000 people?",Will the U.S. collect between $200b and $500b in revenue in 2025?,720,-6.931230046050856,7.934671970454044,-1.5010977301046808,124
+64,Will the U.S. collect between $200b and $500b in revenue in 2025?,"Will Trump deport 750,000 or more people in 2025?",720,-7.270339652188018,10.867602563327331,-0.35582591469520597,119
+65,"Will Trump deport less than 250,000?",Will GTA 6 cost $100+?,720,-7.883983609166753,10.989885549997496,-0.38264245815868825,167
+66,Will GTA 6 cost $100+?,Will the U.S. collect between $200b and $500b in revenue in 2025?,720,-10.104518064600496,10.959069070500973,-1.1682283376865006,134
